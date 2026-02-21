@@ -25,7 +25,7 @@ function StartPage({ onEnter }) {
         </p>
 
         <button className="enter-btn" onClick={onEnter}>
-          For you
+          For you!!
         </button>
       </div>
     </div>
